@@ -1,0 +1,4 @@
+
+# Local Claude Code skill install (third-party, not committed)
+.claude/
+skills-lock.json
